@@ -1,0 +1,180 @@
+<!--
+  Section      : B.Tech AIML - Sec F
+  Project Name : Personal Portfolio Website
+  Page Name    : index.html
+  Assignment   : Assignment 2 - CSS Core (external stylesheet)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a B.Tech AIML student">
+  <title>My Portfolio | B.Tech AIML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+  <!-- Accessibility: skip link -->
+  <a href="#main-content">Skip to main content</a>
+
+  <!-- ===== Header & Navigation ===== -->
+  <header class="site-header">
+    <h1>Sujal Choudhary</h1>
+    <p class="tagline">B.Tech AIML Student | Aspiring Web &amp; AI Developer</p>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ===== Hero Section ===== -->
+    <section id="hero" class="hero">
+      <h2>Hello, I'm Sujal Choudhary!</h2>
+      <p>
+        Welcome to my portfolio. I am learning to build clean, accessible
+        websites and explore the world of Artificial Intelligence and
+        Machine Learning.
+      </p>
+      <p><a href="#projects" class="btn">View my projects</a></p>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <hr>
+
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <figure>
+        <img class="profile-img" src="images/profile.svg"
+             alt="Profile photo of Sujal Choudhary, a B.Tech AIML student"
+             width="200" height="200">
+        <figcaption>Sujal Choudhary</figcaption>
+      </figure>
+      <p>
+        I am a B.Tech student specialising in Artificial Intelligence and
+        Machine Learning (Section F). I enjoy solving problems, learning new
+        technologies, and turning ideas into working projects. Currently I am
+        learning web development, starting with HTML.
+      </p>
+    </section>
+
+    <!-- ===== Projects Section ===== -->
+    <hr>
+
+    <section id="projects" class="card">
+      <h2>My Projects</h2>
+
+      <article class="project">
+        <h3>Project 1: Student Marks Calculator</h3>
+        <p>A simple program that calculates total marks and percentage for a student.</p>
+      </article>
+
+      <article class="project">
+        <h3>Project 2: To-Do List Web Page</h3>
+        <p>A basic web page that lists daily tasks using semantic HTML.</p>
+      </article>
+
+      <article class="project">
+        <h3>Project 3: Iris Flower Classifier</h3>
+        <p>A beginner machine learning model that predicts flower species from measurements.</p>
+      </article>
+    </section>
+
+    <!-- ===== Skills Section ===== -->
+    <hr>
+
+    <section id="skills" class="card">
+      <h2>Technical Skills</h2>
+      <table class="skills-table">
+        <caption>My skills and current learning levels</caption>
+        <thead>
+          <tr>
+            <th scope="col">Skill / Tool</th>
+            <th scope="col">Category</th>
+            <th scope="col">Learning Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML</td>
+            <td>Web Development</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Web Development</td>
+            <td>Just Started</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Web Development</td>
+            <td>Just Started</td>
+          </tr>
+          <tr>
+            <td>Python</td>
+            <td>Programming / AI</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>Git &amp; GitHub</td>
+            <td>Tools</td>
+            <td>Beginner</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <hr>
+
+    <section id="contact" class="card">
+      <h2>Contact Me</h2>
+      <form class="contact-form" action="mailto:sujalc9717@gmail.com" method="post" enctype="text/plain">
+
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name"
+                 placeholder="Enter your full name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email"
+                 placeholder="Enter your email address" required>
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="40"
+                    placeholder="Write your message here" required></textarea>
+        </p>
+
+        <p>
+          <button type="submit" class="btn">Send Message</button>
+          <button type="reset" class="btn btn-secondary">Clear</button>
+        </p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Sujal Choudhary. All rights reserved.</p>
+    <p><a href="https://github.com/i-amsujal" target="_blank" rel="noopener">GitHub: i-amsujal</a></p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+  <!-- Fixed "Back to Top" button -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">&uarr; Top</a>
+
+</body>
+</html>
